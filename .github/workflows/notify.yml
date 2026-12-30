@@ -5,7 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
-      MESSAGE: ${{ github.event.head_commit.message }}
     steps:
       - run: |
-          echo "pushed: $MESSAGE"
+          echo "pushed: ${{ github.event.head_commit.message }}"
